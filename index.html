@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b2033">
+  <meta name="description" content="MBA 8208 Marketing Management and Strategy — course-grounded practice centre.">
+  <title>MBA 8208 Practice Centre</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <button class="brand" data-nav="home" aria-label="Home">
+        <span class="brand-mark">82</span>
+        <span class="brand-copy"><b>MBA 8208</b><small>Practice Centre</small></span>
+      </button>
+      <nav class="nav-list">
+        <button class="nav-item active" data-nav="home"><span>⌂</span><b>Overview</b></button>
+        <button class="nav-item" data-nav="practice"><span>✓</span><b>Practice</b></button>
+        <button class="nav-item" data-nav="learn"><span>▤</span><b>Concept Review</b></button>
+        <button class="nav-item" data-nav="formulas"><span>∑</span><b>Formula Lab</b></button>
+        <button class="nav-item" data-nav="dashboard"><span>↗</span><b>Performance</b></button>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="course-badge"><span>Source</span><strong>Miva course material</strong><small>6 study sessions · 148-page PDF</small></div>
+      </div>
+    </aside>
+
+    <div class="main-shell">
+      <header class="topbar">
+        <div>
+          <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu">☰</button>
+          <span class="eyebrow">Marketing Management and Strategy</span>
+          <h1 id="screenTitle">Overview</h1>
+        </div>
+        <div class="top-actions">
+          <button id="searchBtn" class="icon-btn" aria-label="Search concepts">⌕</button>
+          <button id="themeBtn" class="icon-btn" aria-label="Toggle theme">◐</button>
+        </div>
+      </header>
+
+      <main id="mainContent">
+        <section id="homeScreen" class="screen active">
+          <div class="hero card">
+            <div class="hero-copy">
+              <div class="kicker-row"><span class="pill accent">Course-grounded</span><span class="pill">Nigeria context included</span></div>
+              <h2>Study the course.<br><em>Understand the strategy.</em></h2>
+              <p>A cleaner practice centre built from the MBA 8208 material: concepts, scenarios, calculations, mock exams and performance tracking.</p>
+              <div class="hero-actions">
+                <button class="primary-btn" id="heroStart">Start a practice session <span>→</span></button>
+                <button class="secondary-btn" data-nav="learn">Review concepts</button>
+              </div>
+            </div>
+            <div class="hero-panel">
+              <div class="hero-number" id="questionCount">1,000</div>
+              <div class="hero-label">practice questions</div>
+              <div class="hero-divider"></div>
+              <div class="hero-mini"><b>6</b><span>study sessions</span></div>
+              <div class="hero-mini"><b id="conceptCount">—</b><span>course concepts</span></div>
+              <div class="hero-mini"><b>20</b><span>mock exams</span></div>
+            </div>
+          </div>
+
+          <section class="section-block">
+            <div class="section-heading"><div><span class="eyebrow">Study smarter</span><h3>Choose how you want to prepare</h3></div></div>
+            <div class="mode-grid">
+              <button class="mode-card" data-quick="daily"><span class="mode-icon">⚡</span><div><b>Daily 20</b><small>Mixed questions across the course</small></div><span class="arrow">→</span></button>
+              <button class="mode-card" data-quick="mock"><span class="mode-icon">◷</span><div><b>Mock exam</b><small>50 questions · 60 minutes</small></div><span class="arrow">→</span></button>
+              <button class="mode-card" data-nav="formulas"><span class="mode-icon">∑</span><div><b>Formula Lab</b><small>CAC, ROI, elasticity, conversion & more</small></div><span class="arrow">→</span></button>
+              <button class="mode-card" data-quick="weak"><span class="mode-icon">↻</span><div><b>Weak areas</b><small id="weakAreasLabel">No saved mistakes yet</small></div><span class="arrow">→</span></button>
+            </div>
+          </section>
+
+          <section class="section-block">
+            <div class="section-heading"><div><span class="eyebrow">Course map</span><h3>Six study sessions</h3></div><button class="text-btn" data-nav="learn">View all concepts</button></div>
+            <div id="sessionGrid" class="session-grid"></div>
+          </section>
+
+          <section class="section-block split-grid">
+            <div class="card progress-card">
+              <div class="section-heading compact"><div><span class="eyebrow">Your progress</span><h3>Performance snapshot</h3></div><button class="text-btn" data-nav="dashboard">Details</button></div>
+              <div class="kpi-row">
+                <div><span>Attempts</span><b id="kpiAttempts">0</b></div>
+                <div><span>Average</span><b id="kpiAverage">—</b></div>
+                <div><span>Best</span><b id="kpiBest">—</b></div>
+              </div>
+              <div id="recentAttempts" class="recent-list empty">Your completed sessions will appear here.</div>
+            </div>
+            <div class="card source-card">
+              <span class="eyebrow">Built from your material</span>
+              <h3>Not generic marketing trivia.</h3>
+              <p>The bank follows Miva’s six-session structure, including Nigeria-specific examples, the 4Es, portfolio tools, ROI, global entry, digital strategy, ethics and future trends.</p>
+              <div class="source-tags"><span>STP</span><span>Ansoff</span><span>BCG</span><span>ROI</span><span>Global</span><span>Digital</span><span>Ethics</span></div>
+            </div>
+          </section>
+        </section>
+
+        <section id="practiceScreen" class="screen">
+          <div class="practice-layout">
+            <section class="card setup-card">
+              <div class="section-heading"><div><span class="eyebrow">Build a session</span><h3>Practice settings</h3></div><span id="availableCount" class="pill">1,000 available</span></div>
+              <div class="form-grid">
+                <label><span>Mode</span><select id="modeSelect"><option value="study">Study mode</option><option value="mock">Mock examination</option><option value="incorrect">Incorrect questions</option><option value="bookmarked">Bookmarked questions</option></select></label>
+                <label id="mockField" class="hidden"><span>Mock set</span><select id="mockSelect"></select></label>
+                <label><span>Study session</span><select id="sessionSelect"></select></label>
+                <label><span>Topic</span><select id="topicSelect"></select></label>
+                <label><span>Difficulty</span><select id="difficultySelect"><option value="all">All difficulties</option><option>Easy</option><option>Medium</option><option>Hard</option></select></label>
+                <label id="countField"><span>Questions</span><select id="countSelect"><option>10</option><option>20</option><option selected>30</option><option>50</option><option>100</option><option value="all">All available</option></select></label>
+              </div>
+              <div class="toggle-grid">
+                <label class="toggle-row"><input id="timerToggle" type="checkbox"><span class="switch"></span><div><b>Timed practice</b><small>Use exam pressure when you are ready</small></div></label>
+                <label class="toggle-row"><input id="shuffleToggle" type="checkbox" checked><span class="switch"></span><div><b>Shuffle questions</b><small>Different order every attempt</small></div></label>
+              </div>
+              <label id="timerField" class="inline-field hidden"><span>Minutes</span><input id="timerMinutes" type="number" min="1" max="180" value="60"></label>
+              <div id="setupMessage" class="message hidden"></div>
+              <button id="startBtn" class="primary-btn full">Start practice <span>→</span></button>
+            </section>
+
+            <aside class="card exam-blueprint">
+              <span class="eyebrow">Question mix</span><h3>Designed for understanding</h3>
+              <div class="blueprint-list"><div><b>Concept recognition</b><span>Definitions and models</span></div><div><b>Scenario application</b><span>What should a marketer do?</span></div><div><b>Comparison</b><span>Similar ideas, key differences</span></div><div><b>Metrics</b><span>Interpretation and calculations</span></div><div><b>Nigeria context</b><span>Local market constraints and choices</span></div></div>
+            </aside>
+          </div>
+        </section>
+
+        <section id="quizScreen" class="screen">
+          <div class="quiz-shell">
+            <div class="quiz-head card">
+              <div><span id="quizMode" class="eyebrow">Study mode</span><h3 id="quizTitle">Practice session</h3></div>
+              <div class="quiz-meta"><span id="quizPosition">1 / 20</span><span id="quizTimer" class="timer hidden">60:00</span></div>
+              <div class="progress-track"><div id="quizProgress" class="progress-fill"></div></div>
+            </div>
+            <div class="quiz-body">
+              <main class="card question-card">
+                <div class="question-top"><div class="question-badges"><span id="qSession" class="pill">Session 1</span><span id="qDifficulty" class="pill">Easy</span></div><button id="bookmarkBtn" class="bookmark-btn" aria-label="Bookmark">☆</button></div>
+                <h2 id="questionText"></h2>
+                <div id="options" class="options"></div>
+                <div id="feedback" class="feedback hidden"></div>
+                <div class="question-actions"><button id="prevBtn" class="secondary-btn">← Previous</button><button id="nextBtn" class="primary-btn">Next →</button></div>
+              </main>
+              <aside class="card quiz-nav"><div class="section-heading compact"><div><span class="eyebrow">Navigator</span><h3>Questions</h3></div></div><div id="questionNav" class="question-nav-grid"></div><div class="nav-legend"><span><i class="dot answered"></i>Answered</span><span><i class="dot current"></i>Current</span></div><button id="submitBtn" class="danger-btn full">Finish session</button></aside>
+            </div>
+          </div>
+        </section>
+
+        <section id="resultsScreen" class="screen">
+          <div class="results-hero card"><div><span class="eyebrow">Session complete</span><h2 id="resultHeadline">Good work.</h2><p id="resultSub"></p></div><div class="score-ring"><b id="resultScore">0%</b><span>score</span></div></div>
+          <div class="result-grid"><div class="card"><span>Correct</span><b id="resultCorrect">0</b></div><div class="card"><span>Incorrect</span><b id="resultIncorrect">0</b></div><div class="card"><span>Unanswered</span><b id="resultUnanswered">0</b></div><div class="card"><span>Time</span><b id="resultTime">—</b></div></div>
+          <div class="card review-card"><div class="section-heading"><div><span class="eyebrow">Review</span><h3>Learn from every miss</h3></div><button id="retryIncorrectBtn" class="secondary-btn">Retry incorrect</button></div><div id="reviewList"></div></div>
+        </section>
+
+        <section id="learnScreen" class="screen">
+          <div class="learn-toolbar card"><input id="conceptSearch" type="search" placeholder="Search concepts, models, metrics…"><select id="learnSession"></select><span id="conceptVisibleCount" class="pill"></span></div>
+          <div id="conceptList" class="concept-list"></div>
+        </section>
+
+        <section id="formulasScreen" class="screen">
+          <div class="formula-intro card"><div><span class="eyebrow">Formula Lab</span><h2>Understand the marketing maths.</h2><p>Every formula is tied to a management question: acquisition efficiency, conversion, share, margin, elasticity and return on marketing investment.</p></div><button id="formulaDrillBtn" class="primary-btn">Start formula drill →</button></div>
+          <div id="formulaGrid" class="formula-grid"></div>
+          <div class="card calculator-card"><div><span class="eyebrow">Quick calculator</span><h3>Marketing ROI</h3></div><div class="calc-grid"><label><span>Incremental revenue</span><input id="calcRevenue" type="number" placeholder="10000000"></label><label><span>Gross margin %</span><input id="calcMargin" type="number" placeholder="30"></label><label><span>Marketing investment</span><input id="calcSpend" type="number" placeholder="2000000"></label><button id="calcBtn" class="secondary-btn">Calculate</button><div id="calcResult" class="calc-result">Enter values to calculate.</div></div></div>
+        </section>
+
+        <section id="dashboardScreen" class="screen">
+          <div class="dashboard-kpis"><div class="card"><span>Total attempts</span><b id="dashAttempts">0</b></div><div class="card"><span>Questions answered</span><b id="dashAnswered">0</b></div><div class="card"><span>Average score</span><b id="dashAverage">—</b></div><div class="card"><span>Best score</span><b id="dashBest">—</b></div></div>
+          <div class="dashboard-grid"><div class="card"><div class="section-heading compact"><div><span class="eyebrow">Mastery</span><h3>By study session</h3></div></div><div id="masteryList" class="mastery-list"></div></div><div class="card"><div class="section-heading compact"><div><span class="eyebrow">History</span><h3>Recent attempts</h3></div></div><div id="historyList" class="history-list"></div><button id="resetProgress" class="text-btn danger-text">Reset local progress</button></div></div>
+        </section>
+      </main>
+
+      <footer class="site-footer" aria-label="Practice centre information">
+        <div class="footer-left">
+          <strong>MBA 8208 Marketing Management and Strategy</strong>
+          <span>Designed and developed for <b>Adaaku Peter.</b></span>
+        </div>
+        <div class="footer-right">
+          Independent examination-practice resource · Not an official university product
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <div id="searchModal" class="modal hidden" role="dialog" aria-modal="true"><div class="modal-card"><div class="modal-head"><div><span class="eyebrow">Quick search</span><h3>Find a concept</h3></div><button id="closeSearch" class="icon-btn">×</button></div><input id="globalSearch" type="search" placeholder="Try: Ansoff, CAC, omnichannel, ethics…" autofocus><div id="globalResults" class="global-results"></div></div></div>
+  <div id="overlay" class="overlay hidden"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
